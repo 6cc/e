@@ -1,0 +1,4 @@
+---
+{,"permalink":"/log/",}
+---
+permalink-changelog

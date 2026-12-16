@@ -1,0 +1,4 @@
+---
+permalink: /random/
+eleventyExcludeFromCollections: true
+---
