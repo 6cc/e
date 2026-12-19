@@ -1,6 +1,6 @@
 ---
-{,"permalink":"/digital-g/","pinned":true,"tags":["gardenEntry"],"dg-note-properties":{}}
+{,"permalink":"/digital-g/","pinned":true,"tags":["ardenEntry"],"dg-note-properties":{}}
 ---
 <h1 style="font-size: 128px">🏡</h1>
 
-# Obsidian Digital Garden
+# bsidian Digital Garden
